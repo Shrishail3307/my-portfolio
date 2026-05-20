@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shrishail Rakate – MCA Student, Web Developer &amp; Aspiring Data Analyst" />
+  <title>Shrishail Rakate – Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ░░ LOADING SCREEN ░░ -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">SR</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-text">Initializing portfolio...</p>
+    </div>
+  </div>
+
+  <!-- ░░ CURSOR GLOW ░░ -->
+  <div id="cursor-glow"></div>
+
+  <!-- ░░ SCROLL TO TOP ░░ -->
+  <button id="scroll-top" aria-label="Scroll to top">↑</button>
+
+  <!-- ░░ TOAST CONTAINER ░░ -->
+  <div id="toast-container"></div>
+
+  <!-- ░░ FLOATING SOCIAL ICONS ░░ -->
+  <div class="floating-social">
+    <a href="https://www.linkedin.com/in/shrishail-rakate-572293276" target="_blank" rel="noopener" title="LinkedIn">
+      <span>in</span>
+    </a>
+    <a href="https://github.com/Shrishail3307" target="_blank" rel="noopener" title="GitHub">
+      <span>⌥</span>
+    </a>
+    <a href="mailto:shrishailrakate11@gmail.com" title="Email">
+      <span>✉</span>
+    </a>
+  </div>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <header id="navbar">
+    <nav class="nav-container">
+      <a href="#home" class="nav-logo">SR<span class="dot">.</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active"><span class="nav-icon">🏠</span> Home</a></li>
+        <li><a href="#about" class="nav-link"><span class="nav-icon">👤</span> About</a></li>
+        <li><a href="#skills" class="nav-link"><span class="nav-icon">⚡</span> Skills</a></li>
+        <li><a href="#projects" class="nav-link"><span class="nav-icon">💻</span> Projects</a></li>
+        <li><a href="#education" class="nav-link"><span class="nav-icon">🎓</span> Education</a></li>
+        <li><a href="#contact" class="nav-link"><span class="nav-icon">📬</span> Contact</a></li>
+        <li><a href="#resume" class="nav-link nav-link-resume"><span class="nav-icon">📄</span> Resume</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" aria-label="Toggle theme" title="Toggle Dark/Light">
+          <span id="theme-icon">☀</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile sidebar overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <aside class="sidebar" id="sidebar">
+      <button class="sidebar-close" id="sidebarClose">✕</button>
+      <ul>
+        <li><a href="#home" class="sidebar-link">🏠 Home</a></li>
+        <li><a href="#about" class="sidebar-link">👤 About</a></li>
+        <li><a href="#skills" class="sidebar-link">⚡ Skills</a></li>
+        <li><a href="#projects" class="sidebar-link">💻 Projects</a></li>
+        <li><a href="#education" class="sidebar-link">🎓 Education</a></li>
+        <li><a href="#contact" class="sidebar-link">📬 Contact</a></li>
+        <li><a href="#resume" class="sidebar-link">📄 Resume</a></li>
+      </ul>
+    </aside>
+  </header>
+
+  <main>
+
+    <!-- ░░ HERO SECTION ░░ -->
+    <section id="home" class="hero">
+      <canvas id="particles"></canvas>
+
+      <div class="hero-content">
+        <p class="hero-greeting fade-in-up">Hello World! 👋 I'm</p>
+        <h1 class="hero-name fade-in-up delay-1">Shrishail<br /><span class="accent">Rakate</span></h1>
+        <p class="hero-role fade-in-up delay-2">
+          <span id="typed-text"></span><span class="cursor-blink">|</span>
+        </p>
+        <p class="hero-sub fade-in-up delay-3">
+          MCA Student · Web Developer · Aspiring Data Analyst<br />
+          📍 Bavachi, Maharashtra
+        </p>
+        <div class="hero-cta fade-in-up delay-4">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Hire Me</a>
+          <a href="#resume" class="btn btn-ghost">📄 View Resume</a>
+        </div>
+
+        <div class="hero-stats fade-in-up delay-5">
+          <div class="stat">
+            <span class="stat-num counter" data-target="2">0</span>+
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num counter" data-target="5">0</span>+
+            <span class="stat-label">Technologies</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num counter" data-target="74">0</span>%
+            <span class="stat-label">BCA Score</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="scroll-indicator">
+        <div class="scroll-dot"></div>
+      </div>
+    </section>
+
+    <!-- ░░ ABOUT SECTION ░░ -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Who Am I</span>
+          <h2 class="section-title">About <span class="accent">Me</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-avatar reveal">
+            <div class="avatar-wrapper">
+              <img src="profile.png" alt="Shrishail Rakate" class="avatar-photo" />
+              <div class="avatar-ring"></div>
+              <div class="avatar-ring ring-2"></div>
+            </div>
+            <div class="visitor-card">
+              <span class="visitor-icon">👁</span>
+              <div>
+                <p class="visitor-label">Portfolio Views</p>
+                <p class="visitor-count" id="visitorCount">—</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-text reveal delay-2">
+            <p class="about-lead">
+              I'm an <strong>MCA student</strong> at Rajarambapu Institute of Technology with a passion
+              for building clean, functional web applications and extracting insights from data.
+            </p>
+            <p>
+              My journey started with a BCA from Yashwantrao Chavan College, Islampur, where I built a
+              solid foundation in programming and databases. I enjoy turning complex problems into elegant
+              digital solutions — whether it's a full-stack web app or a data-driven dashboard.
+            </p>
+            <p>
+              I'm actively seeking opportunities where I can contribute, grow, and keep learning at the
+              intersection of <strong>web development</strong> and <strong>data analytics</strong>.
+            </p>
+
+            <div class="about-details">
+              <div class="detail-item"><span>📧</span><a href="mailto:shrishailrakate11@gmail.com">shrishailrakate11@gmail.com</a></div>
+              <div class="detail-item"><span>📞</span><a href="tel:7517241778">+91 7517241778</a></div>
+              <div class="detail-item"><span>📍</span><span>Bavachi, Maharashtra</span></div>
+              <div class="detail-item"><span>🎓</span><span>MCA – Pursuing (RIT)</span></div>
+            </div>
+
+            <div class="about-actions">
+              <a href="mailto:shrishailrakate11@gmail.com" class="btn btn-primary">Get in Touch</a>
+            </div>
+            <div class="location-map reveal delay-3">
+              <p class="map-label">📍 My Location – Bavachi, Maharashtra</p>
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d500!2d74.366722!3d16.9642738!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc10dc8ce5e8d79%3A0x208c66e383908c55!2sBavachi%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1715000000000"
+                width="100%"
+                height="220"
+                style="border:0; border-radius: 12px; margin-top: 1rem;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Shrishail's Home Location">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ SKILLS SECTION ░░ -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">What I Know</span>
+          <h2 class="section-title">Technical <span class="accent">Skills</span></h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-category reveal">
+            <h3 class="skill-cat-title">⚡ Programming</h3>
+            <div class="skill-bars">
+              <div class="skill-bar-item" data-skill="Java" data-pct="75">
+                <div class="skill-label"><span>Java</span><span class="skill-pct">75%</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-bar-item" data-skill="Python" data-pct="70">
+                <div class="skill-label"><span>Python</span><span class="skill-pct">70%</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-bar-item" data-skill="C" data-pct="65">
+                <div class="skill-label"><span>C</span><span class="skill-pct">65%</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-bar-item" data-skill="JavaScript" data-pct="72">
+                <div class="skill-label"><span>JavaScript</span><span class="skill-pct">72%</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-bar-item" data-skill="PHP" data-pct="60">
+                <div class="skill-label"><span>PHP</span><span class="skill-pct">60%</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category reveal delay-2">
+            <h3 class="skill-cat-title">🌐 Web &amp; Databases</h3>
+            <div class="skill-bars">
+              <div class="skill-bar-item" data-skill="HTML/CSS" data-pct="88">
+                <div class="skill-label"><span>HTML / CSS</span><span class="skill-pct">88%</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-bar-item" data-skill="Bootstrap" data-pct="78">
+                <div class="skill-label"><span>Bootstrap</span><span class="skill-pct">78%</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-bar-item" data-skill="MySQL" data-pct="75">
+                <div class="skill-label"><span>MySQL</span><span class="skill-pct">75%</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-bar-item" data-skill="MongoDB" data-pct="68">
+                <div class="skill-label"><span>MongoDB</span><span class="skill-pct">68%</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-bar-item" data-skill="React" data-pct="65">
+                <div class="skill-label"><span>React</span><span class="skill-pct">65%</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-badges reveal">
+          <span class="badge">HTML5</span>
+          <span class="badge">CSS3</span>
+          <span class="badge">JavaScript</span>
+          <span class="badge">jQuery</span>
+          <span class="badge">React</span>
+          <span class="badge">PHP</span>
+          <span class="badge">Java</span>
+          <span class="badge">Python</span>
+          <span class="badge">MySQL</span>
+          <span class="badge">MongoDB</span>
+          <span class="badge">Bootstrap</span>
+          <span class="badge">XAMPP</span>
+          <span class="badge">Git</span>
+          <span class="badge">Linux</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ PROJECTS SECTION ░░ -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">What I've Built</span>
+          <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+        </div>
+
+        <div class="projects-grid">
+
+          <article class="project-card reveal">
+            <div class="project-card-inner">
+              <div class="project-top">
+                <div class="project-icon">🧺</div>
+                <div class="project-links">
+                  <a href="https://github.com/Shrishail3307" target="_blank" class="project-link" title="GitHub">⌥</a>
+                </div>
+              </div>
+              <h3 class="project-title">Laundry Management System</h3>
+              <p class="project-desc">
+                A desktop-based application to manage laundry services end-to-end — from customer
+                registration and order tracking to billing and service status updates. Features a fully
+                normalized MySQL database for customer records, order history, and pricing.
+              </p>
+              <div class="project-stack">
+                <span>Java</span><span>HTML</span><span>CSS</span><span>MySQL</span>
+              </div>
+              <div class="project-features">
+                <div class="feature">✔ Customer Registration</div>
+                <div class="feature">✔ Order Tracking</div>
+                <div class="feature">✔ Billing Module</div>
+                <div class="feature">✔ Service Status Updates</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-2">
+            <div class="project-card-inner">
+              <div class="project-top">
+                <div class="project-icon">🤖</div>
+                <div class="project-links">
+                  <a href="https://github.com/Shrishail3307" target="_blank" class="project-link" title="GitHub">⌥</a>
+                </div>
+              </div>
+              <h3 class="project-title">Chatbot Application</h3>
+              <p class="project-desc">
+                A web-based AI chatbot built with React for the frontend and MongoDB as the persistence
+                layer. Features real-time messaging UI, responsive design, and smooth interaction flows
+                focused on delightful UX.
+              </p>
+              <div class="project-stack">
+                <span>React</span><span>MongoDB</span><span>JavaScript</span><span>CSS</span>
+              </div>
+              <div class="project-features">
+                <div class="feature">✔ Real-time Messaging UI</div>
+                <div class="feature">✔ MongoDB Storage</div>
+                <div class="feature">✔ Responsive Design</div>
+                <div class="feature">✔ Smooth UX Interactions</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-wip reveal delay-3">
+            <div class="project-card-inner">
+              <div class="project-top">
+                <div class="project-icon">📊</div>
+                <div class="project-links">
+                  <span class="wip-badge">In Progress</span>
+                </div>
+              </div>
+              <h3 class="project-title">Data Analytics Dashboard</h3>
+              <p class="project-desc">
+                An upcoming data visualization dashboard built with Python and JavaScript charting
+                libraries, designed to surface actionable insights from datasets. Currently in active
+                development as part of MCA coursework.
+              </p>
+              <div class="project-stack">
+                <span>Python</span><span>JavaScript</span><span>MySQL</span><span>Charts.js</span>
+              </div>
+              <div class="project-features">
+                <div class="feature">🔄 Data Ingestion Pipeline</div>
+                <div class="feature">🔄 Interactive Charts</div>
+                <div class="feature">🔄 Filter &amp; Export</div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="ajax-demo reveal">
+          <button id="loadQuote" class="btn btn-outline">
+            <span id="quoteBtn-text">✨ Load Inspiration</span>
+            <span id="quoteSpinner" class="spinner hidden"></span>
+          </button>
+          <div id="quoteBox" class="quote-box hidden"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ EDUCATION SECTION ░░ -->
+    <section id="education" class="section education-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">My Journey</span>
+          <h2 class="section-title">Education <span class="accent">Timeline</span></h2>
+        </div>
+
+        <div class="timeline">
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot">🎓</div>
+            <div class="timeline-card">
+              <div class="timeline-year">2023 – Present</div>
+              <h3>Master of Computer Applications (MCA)</h3>
+              <p class="timeline-place">Rajarambapu Institute of Technology</p>
+              <p class="timeline-desc">Currently pursuing MCA with focus on advanced software engineering, databases, and data analytics.</p>
+              <div class="timeline-badge pursuing">Pursuing</div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal delay-1">
+            <div class="timeline-dot">🏫</div>
+            <div class="timeline-card">
+              <div class="timeline-year">2020 – 2023</div>
+              <h3>Bachelor of Computer Applications (BCA)</h3>
+              <p class="timeline-place">Yashwantrao Chavan College, Islampur</p>
+              <p class="timeline-desc">Graduated with 74% — built strong foundations in programming, DBMS, and web technologies.</p>
+              <div class="timeline-badge good">74%</div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal delay-2">
+            <div class="timeline-dot">📘</div>
+            <div class="timeline-card">
+              <div class="timeline-year">HSC</div>
+              <h3>Higher Secondary Certificate (HSC)</h3>
+              <p class="timeline-place">Maharashtra State Board</p>
+              <p class="timeline-desc">Completed HSC with 60.33%, forming the academic stepping stone toward computer science.</p>
+              <div class="timeline-badge">60.33%</div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal delay-3">
+            <div class="timeline-dot">📗</div>
+            <div class="timeline-card">
+              <div class="timeline-year">SSC</div>
+              <h3>Secondary School Certificate (SSC)</h3>
+              <p class="timeline-place">Maharashtra State Board</p>
+              <p class="timeline-desc">Excelled in SSC with an impressive 91.60%, demonstrating strong academic foundation.</p>
+              <div class="timeline-badge excellent">91.60%</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ RESUME SECTION ░░ -->
+    <section id="resume" class="section resume-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">My Credentials</span>
+          <h2 class="section-title">My <span class="accent">Resume</span></h2>
+          <p class="section-subtitle">A snapshot of my academic background, technical skills, and project experience.</p>
+        </div>
+
+        <div class="resume-actions reveal">
+          <button id="showResumeBtn" class="btn btn-primary btn-lg">
+            <span class="btn-icon">👁</span> Show Resume
+          </button>
+          <a id="downloadResumeBtn" href="#" class="btn btn-outline btn-lg" download="Shrishail_Rakate_Resume.html">
+            <span class="btn-icon">⬇</span> Download Resume
+          </a>
+        </div>
+
+        <div id="resumeViewer" class="resume-viewer hidden">
+          <div class="resume-toolbar">
+            <span class="resume-toolbar-title">📄 Shrishail Rakate — Resume</span>
+            <div class="resume-toolbar-actions">
+              <button id="printResumeBtn" class="toolbar-btn">🖨 Print</button>
+              <button id="closeResumeBtn" class="toolbar-btn toolbar-btn-close">✕ Close</button>
+            </div>
+          </div>
+
+          <div class="resume-card" id="resumeCard">
+            <div class="rc-header">
+              <div class="rc-avatar">SR</div>
+              <div class="rc-header-info">
+                <h1 class="rc-name">Shrishail Sanjay Rakate</h1>
+                <p class="rc-role">Web Developer &amp; Aspiring Data Analyst · MCA Student</p>
+                <div class="rc-contacts">
+                  <span>📍 Bavachi, Maharashtra</span>
+                  <span>📞 +91 7517241778</span>
+                  <span>📧 shrishailrakate11@gmail.com</span>
+                  <span>🔗 <a href="https://www.linkedin.com/in/shrishail-rakate-572293276" target="_blank">LinkedIn</a></span>
+                  <span>⌥ <a href="https://github.com/Shrishail3307" target="_blank">GitHub</a></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="rc-body">
+              <div class="rc-section">
+                <h2 class="rc-section-title">🎯 Career Objective</h2>
+                <p class="rc-text">
+                  Aspiring Data Analyst and Web Developer looking to start a professional career by applying
+                  analytical and development skills in a growth-oriented organization. Eager to contribute,
+                  learn, and grow through challenging real-world projects.
+                </p>
+              </div>
+
+              <div class="rc-two-col">
+                <div class="rc-left">
+                  <div class="rc-section">
+                    <h2 class="rc-section-title">🎓 Education</h2>
+                    <div class="rc-edu-item">
+                      <div class="rc-edu-top"><strong>MCA</strong><span class="rc-badge pursuing">Pursuing</span></div>
+                      <p class="rc-edu-place">Rajarambapu Institute of Technology</p>
+                      <p class="rc-edu-year">2023 – Present</p>
+                    </div>
+                    <div class="rc-edu-item">
+                      <div class="rc-edu-top"><strong>BCA</strong><span class="rc-badge good">74%</span></div>
+                      <p class="rc-edu-place">Yashwantrao Chavan College, Islampur</p>
+                      <p class="rc-edu-year">2020 – 2023</p>
+                    </div>
+                    <div class="rc-edu-item">
+                      <div class="rc-edu-top"><strong>HSC</strong><span class="rc-badge">60.33%</span></div>
+                      <p class="rc-edu-place">Maharashtra State Board</p>
+                    </div>
+                    <div class="rc-edu-item">
+                      <div class="rc-edu-top"><strong>SSC</strong><span class="rc-badge excellent">91.60%</span></div>
+                      <p class="rc-edu-place">Maharashtra State Board</p>
+                    </div>
+                  </div>
+
+                  <div class="rc-section">
+                    <h2 class="rc-section-title">⚡ Technical Skills</h2>
+                    <div class="rc-skill-group">
+                      <p class="rc-skill-label">Programming</p>
+                      <div class="rc-pills">
+                        <span>C</span><span>Java</span><span>Python</span><span>JavaScript</span><span>PHP</span>
+                      </div>
+                    </div>
+                    <div class="rc-skill-group">
+                      <p class="rc-skill-label">Web</p>
+                      <div class="rc-pills">
+                        <span>HTML5</span><span>CSS3</span><span>Bootstrap</span><span>React</span>
+                      </div>
+                    </div>
+                    <div class="rc-skill-group">
+                      <p class="rc-skill-label">Databases</p>
+                      <div class="rc-pills"><span>MySQL</span><span>MongoDB</span></div>
+                    </div>
+                    <div class="rc-skill-group">
+                      <p class="rc-skill-label">Tools &amp; OS</p>
+                      <div class="rc-pills">
+                        <span>XAMPP</span><span>Git</span><span>Windows</span><span>Linux</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="rc-right">
+                  <div class="rc-section">
+                    <h2 class="rc-section-title">💻 Projects</h2>
+                    <div class="rc-project">
+                      <div class="rc-project-top">
+                        <h3>🧺 Laundry Management System</h3>
+                        <div class="rc-pills"><span>Java</span><span>HTML</span><span>CSS</span><span>MySQL</span></div>
+                      </div>
+                      <ul class="rc-bullets">
+                        <li>Desktop-based application to manage laundry services and customer records.</li>
+                        <li>Modules for customer registration, order tracking, billing, and service status updates.</li>
+                        <li>Used Java for app development and MySQL for database management.</li>
+                        <li>Designed normalized tables for customer details, order history, and pricing.</li>
+                      </ul>
+                    </div>
+                    <div class="rc-project">
+                      <div class="rc-project-top">
+                        <h3>🤖 Chatbot Application</h3>
+                        <div class="rc-pills"><span>React</span><span>MongoDB</span><span>JavaScript</span></div>
+                      </div>
+                      <ul class="rc-bullets">
+                        <li>Web-based chatbot using React for the frontend and MongoDB for storage.</li>
+                        <li>Designed interactive UI components for real-time user messaging and responses.</li>
+                        <li>Focused on responsive design and smooth UI interaction for great UX.</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="rc-section">
+                    <h2 class="rc-section-title">🌟 Strengths</h2>
+                    <ul class="rc-bullets">
+                      <li>Quick learner with strong analytical thinking</li>
+                      <li>Effective team player and communicator</li>
+                      <li>Passionate about clean, maintainable code</li>
+                      <li>Adaptable to new technologies and frameworks</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="rc-footer">
+              <p>References available upon request &nbsp;|&nbsp; Portfolio: <a href="#">shrishailrakate.dev</a></p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ░░ CONTACT SECTION ░░ -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Let's Talk</span>
+          <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="contact-intro">
+              I'm open to internship opportunities, freelance projects, and collaborative work.
+              Drop me a message and I'll get back to you promptly!
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-card">
+                <div class="cc-icon">📧</div>
+                <div>
+                  <p class="cc-label">Email</p>
+                  <a href="mailto:shrishailrakate11@gmail.com" class="cc-value">shrishailrakate11@gmail.com</a>
+                </div>
+              </div>
+              <div class="contact-card">
+                <div class="cc-icon">📞</div>
+                <div>
+                  <p class="cc-label">Phone</p>
+                  <a href="tel:7517241778" class="cc-value">+91 7517241778</a>
+                </div>
+              </div>
+              <div class="contact-card">
+                <div class="cc-icon">📍</div>
+                <div>
+                  <p class="cc-label">Location</p>
+                  <span class="cc-value">Bavachi, Maharashtra, India</span>
+                </div>
+              </div>
+              <div class="contact-card">
+                <div class="cc-icon">🔗</div>
+                <div>
+                  <p class="cc-label">LinkedIn</p>
+                  <a href="https://www.linkedin.com/in/shrishail-rakate-572293276" target="_blank" class="cc-value">Shrishail Rakate</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrapper reveal delay-2">
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fname">Full Name *</label>
+                  <input type="text" id="fname" name="fname" placeholder="John Doe" />
+                  <span class="form-error" id="fname-error"></span>
+                </div>
+                <div class="form-group">
+                  <label for="femail">Email Address *</label>
+                  <input type="email" id="femail" name="femail" placeholder="john@example.com" />
+                  <span class="form-error" id="femail-error"></span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="fsubject">Subject *</label>
+                <input type="text" id="fsubject" name="fsubject" placeholder="Internship Inquiry" />
+                <span class="form-error" id="fsubject-error"></span>
+              </div>
+              <div class="form-group">
+                <label for="fmessage">Message *</label>
+                <textarea id="fmessage" name="fmessage" rows="5" placeholder="Tell me about your project or opportunity..."></textarea>
+                <span class="form-error" id="fmessage-error"></span>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full" id="formSubmitBtn">
+                <span id="submitText">Send Message 🚀</span>
+                <span class="spinner hidden" id="formSpinner"></span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+
+        <div class="footer-brand">
+          <div class="footer-logo">SR<span class="dot">.</span></div>
+          <p>MCA Student · Web Developer<br />Aspiring Data Analyst</p>
+          <div class="footer-social">
+            <a href="https://www.linkedin.com/in/shrishail-rakate-572293276" target="_blank">in</a>
+            <a href="https://github.com/Shrishail3307" target="_blank">⌥</a>
+            <a href="mailto:shrishailrakate11@gmail.com">✉</a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#resume">Resume</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Tech Stack</h4>
+          <ul>
+            <li><span>HTML · CSS · JS</span></li>
+            <li><span>Java · Python · PHP</span></li>
+            <li><span>MySQL · MongoDB</span></li>
+            <li><span>React · Bootstrap</span></li>
+            <li><span>XAMPP · Linux</span></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:shrishailrakate11@gmail.com">shrishailrakate11@gmail.com</a></li>
+            <li><a href="tel:7517241778">+91 7517241778</a></li>
+            <li><span>Bavachi, Maharashtra</span></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Shrishail Rakate. Crafted with ❤️ &amp; JavaScript.</p>
+        <button class="footer-top-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back to Top ↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- Main JS -->
+  <script src="script.js"></script>
+</body>
+</html>
